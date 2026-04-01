@@ -1,2 +1,2 @@
 # VERSIONES DE MI APP
-* VAYANSE A LA XHUXHA
+* Tu mamá hace jugo
